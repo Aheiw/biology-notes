@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "0",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/精子获能与受精过程.md",
+      "x": 0,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "1",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/体外受精与胚胎培养.md",
+      "x": 440,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/卵裂、囊胚与早期分化.md",
+      "x": 880,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/动物细胞培养的条件与过程.md",
+      "x": 0,
+      "y": 360,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/体细胞核移植与克隆动物.md",
+      "x": 440,
+      "y": 360,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/胚胎分割与克隆繁殖.md",
+      "x": 880,
+      "y": 360,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/胚胎移植与供受体配合.md",
+      "x": 1320,
+      "y": 180,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/干细胞与iPS重编程.md",
+      "x": 440,
+      "y": 720,
+      "width": 350,
+      "height": 190
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "0",
+      "fromSide": "right",
+      "toNode": "1",
+      "toSide": "left",
+      "label": "体外实现受精"
+    },
+    {
+      "id": "e1",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "2",
+      "toSide": "left",
+      "label": "继续发育"
+    },
+    {
+      "id": "e2",
+      "fromNode": "3",
+      "fromSide": "right",
+      "toNode": "4",
+      "toSide": "left",
+      "label": "供体细胞"
+    },
+    {
+      "id": "e3",
+      "fromNode": "4",
+      "fromSide": "right",
+      "toNode": "2",
+      "toSide": "left",
+      "label": "重构胚发育"
+    },
+    {
+      "id": "e4",
+      "fromNode": "2",
+      "fromSide": "right",
+      "toNode": "5",
+      "toSide": "left",
+      "label": "适宜阶段分割"
+    },
+    {
+      "id": "e5",
+      "fromNode": "2",
+      "fromSide": "right",
+      "toNode": "6",
+      "toSide": "left",
+      "label": "培养后移植"
+    },
+    {
+      "id": "e6",
+      "fromNode": "5",
+      "fromSide": "right",
+      "toNode": "6",
+      "toSide": "left",
+      "label": "分割后移植"
+    },
+    {
+      "id": "e7",
+      "fromNode": "7",
+      "fromSide": "right",
+      "toNode": "4",
+      "toSide": "left",
+      "label": "对照：重编程路线"
+    }
+  ]
+}

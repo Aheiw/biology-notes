@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "light",
+      "type": "text",
+      "text": "# 光能\n经色素吸收、传递和转化",
+      "x": 0,
+      "y": -260,
+      "width": 340,
+      "height": 150,
+      "color": "3"
+    },
+    {
+      "id": "pigment",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/光合色素与光能利用.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 170,
+      "color": "3"
+    },
+    {
+      "id": "photo",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/光合作用的过程与物质变化.md",
+      "x": 500,
+      "y": 0,
+      "width": 400,
+      "height": 220,
+      "color": "4"
+    },
+    {
+      "id": "atp",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/ATP与细胞供能.md",
+      "x": 500,
+      "y": 360,
+      "width": 400,
+      "height": 200,
+      "color": "3"
+    },
+    {
+      "id": "resp",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/细胞呼吸的过程与能量变化.md",
+      "x": 1050,
+      "y": 360,
+      "width": 400,
+      "height": 220,
+      "color": "1"
+    },
+    {
+      "id": "food",
+      "type": "file",
+      "file": "必修一 分子与细胞/02 组成细胞的分子/能源物质与种子萌发.md",
+      "x": 1050,
+      "y": 0,
+      "width": 400,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "enzyme",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/酶的本质与催化作用.md",
+      "x": 0,
+      "y": 360,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "curve",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/光合速率、补偿点与曲线分析.md",
+      "x": 500,
+      "y": 760,
+      "width": 400,
+      "height": 240,
+      "color": "6"
+    },
+    {
+      "id": "work",
+      "type": "text",
+      "text": "# 生命活动\n主动运输、合成与分泌、细胞分裂等消耗能量\n\n[[跨膜运输与囊泡运输]]\n[[分泌蛋白的合成与运输]]\n[[细胞周期与有丝分裂]]",
+      "x": 1050,
+      "y": 760,
+      "width": 400,
+      "height": 240,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "light",
+      "fromSide": "right",
+      "toNode": "pigment",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "吸收光能"
+    },
+    {
+      "id": "e1",
+      "fromNode": "pigment",
+      "fromSide": "right",
+      "toNode": "photo",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "推动光反应"
+    },
+    {
+      "id": "e2",
+      "fromNode": "photo",
+      "fromSide": "right",
+      "toNode": "food",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "固定碳并合成有机物"
+    },
+    {
+      "id": "e3",
+      "fromNode": "food",
+      "fromSide": "right",
+      "toNode": "resp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "分解有机物"
+    },
+    {
+      "id": "e4",
+      "fromNode": "resp",
+      "fromSide": "right",
+      "toNode": "atp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "化学能转移"
+    },
+    {
+      "id": "e5",
+      "fromNode": "photo",
+      "fromSide": "right",
+      "toNode": "atp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "光反应产生"
+    },
+    {
+      "id": "e6",
+      "fromNode": "atp",
+      "fromSide": "right",
+      "toNode": "photo",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "暗反应利用"
+    },
+    {
+      "id": "e7",
+      "fromNode": "atp",
+      "fromSide": "right",
+      "toNode": "work",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "水解供能"
+    },
+    {
+      "id": "e8",
+      "fromNode": "enzyme",
+      "fromSide": "right",
+      "toNode": "photo",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "催化"
+    },
+    {
+      "id": "e9",
+      "fromNode": "enzyme",
+      "fromSide": "right",
+      "toNode": "resp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "催化"
+    },
+    {
+      "id": "e10",
+      "fromNode": "photo",
+      "fromSide": "right",
+      "toNode": "curve",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "总制造量"
+    },
+    {
+      "id": "e11",
+      "fromNode": "resp",
+      "fromSide": "right",
+      "toNode": "curve",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "消耗量"
+    }
+  ]
+}

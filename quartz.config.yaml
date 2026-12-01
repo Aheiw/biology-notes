@@ -1,0 +1,49 @@
+extends: default
+configuration:
+  pageTitle: 生物知识库
+  pageTitleSuffix: " · Aheiw"
+  locale: zh-CN
+  baseUrl: aheiw.github.io/biology-notes
+  analytics: null
+  fonts:
+    enabled: false
+  theme:
+    fontOrigin: local
+    typography:
+      header: Microsoft YaHei
+      body: Microsoft YaHei
+      code: Consolas
+    colors:
+      lightMode:
+        light: "#fafbf8"
+        lightgray: "#e1e7df"
+        gray: "#778176"
+        darkgray: "#374337"
+        dark: "#202c23"
+        secondary: "#27634b"
+        tertiary: "#748957"
+        highlight: rgba(91, 133, 96, 0.12)
+        textHighlight: "#edf1b8"
+      darkMode:
+        light: "#171e1a"
+        lightgray: "#303d34"
+        gray: "#9ba99e"
+        darkgray: "#d4ded6"
+        dark: "#eef3eb"
+        secondary: "#8dc7a2"
+        tertiary: "#b0bd84"
+        highlight: rgba(141, 199, 162, 0.14)
+        textHighlight: "#697342"
+plugins:
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/Aheiw/biology-notes

@@ -1,0 +1,194 @@
+{
+  "nodes": [
+    {
+      "id": "0",
+      "type": "file",
+      "file": "选修三 生物技术与工程/01 发酵工程/传统发酵与微生物的分工.md",
+      "x": 0,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "1",
+      "type": "file",
+      "file": "选修三 生物技术与工程/01 发酵工程/微生物培养基与营养.md",
+      "x": 440,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "选修三 生物技术与工程/01 发酵工程/尿素分解菌的筛选与鉴定.md",
+      "x": 880,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "选修三 生物技术与工程/01 发酵工程/发酵工程的流程与控制.md",
+      "x": 1320,
+      "y": 0,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/植物细胞全能性与组织培养.md",
+      "x": 0,
+      "y": 350,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/植物体细胞杂交与原生质体.md",
+      "x": 440,
+      "y": 350,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/动物细胞培养的条件与过程.md",
+      "x": 880,
+      "y": 350,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "选修三 生物技术与工程/02 细胞工程/单克隆抗体的制备与两次筛选.md",
+      "x": 1320,
+      "y": 350,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "选修三 生物技术与工程/03 基因工程/基因工程的主线与目的基因.md",
+      "x": 0,
+      "y": 700,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "选修三 生物技术与工程/03 基因工程/PCR的原理与循环.md",
+      "x": 440,
+      "y": 700,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "10",
+      "type": "file",
+      "file": "选修三 生物技术与工程/03 基因工程/载体与基因表达载体的构建.md",
+      "x": 880,
+      "y": 700,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "11",
+      "type": "file",
+      "file": "选修三 生物技术与工程/03 基因工程/目的基因的导入与检测.md",
+      "x": 1320,
+      "y": 700,
+      "width": 350,
+      "height": 190
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "0",
+      "fromSide": "right",
+      "toNode": "1",
+      "toSide": "left",
+      "label": "培养需求"
+    },
+    {
+      "id": "e1",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "2",
+      "toSide": "left",
+      "label": "选择与鉴别"
+    },
+    {
+      "id": "e2",
+      "fromNode": "2",
+      "fromSide": "right",
+      "toNode": "3",
+      "toSide": "left",
+      "label": "生产菌株"
+    },
+    {
+      "id": "e3",
+      "fromNode": "4",
+      "fromSide": "right",
+      "toNode": "5",
+      "toSide": "left",
+      "label": "杂种细胞再生"
+    },
+    {
+      "id": "e4",
+      "fromNode": "6",
+      "fromSide": "right",
+      "toNode": "7",
+      "toSide": "left",
+      "label": "培养与扩大"
+    },
+    {
+      "id": "e5",
+      "fromNode": "8",
+      "fromSide": "right",
+      "toNode": "9",
+      "toSide": "left",
+      "label": "获取与扩增"
+    },
+    {
+      "id": "e6",
+      "fromNode": "9",
+      "fromSide": "right",
+      "toNode": "10",
+      "toSide": "left",
+      "label": "构建"
+    },
+    {
+      "id": "e7",
+      "fromNode": "10",
+      "fromSide": "right",
+      "toNode": "11",
+      "toSide": "left",
+      "label": "导入检测"
+    },
+    {
+      "id": "e8",
+      "fromNode": "11",
+      "fromSide": "right",
+      "toNode": "4",
+      "toSide": "left",
+      "label": "转化细胞再生成植株"
+    },
+    {
+      "id": "e9",
+      "fromNode": "7",
+      "fromSide": "right",
+      "toNode": "2",
+      "toSide": "left",
+      "label": "对照：筛选目标对象"
+    }
+  ]
+}

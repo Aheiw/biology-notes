@@ -1,0 +1,358 @@
+{
+  "nodes": [
+    {
+      "id": "intro",
+      "type": "text",
+      "text": "# 必修一 · 概念联系\n\n点击笔记阅读完整解释，沿有文字说明的箭头跨章节串联。",
+      "x": 0,
+      "y": -260,
+      "width": 1400,
+      "height": 150,
+      "color": "4"
+    },
+    {
+      "id": "class",
+      "type": "file",
+      "file": "必修一 分子与细胞/01 走进细胞/细胞的统一性与生物分类.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "water",
+      "type": "file",
+      "file": "必修一 分子与细胞/02 组成细胞的分子/水与无机盐.md",
+      "x": 0,
+      "y": 300,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "lipid",
+      "type": "file",
+      "file": "必修一 分子与细胞/02 组成细胞的分子/脂质与磷脂结构.md",
+      "x": 0,
+      "y": 600,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "protein",
+      "type": "file",
+      "file": "必修一 分子与细胞/02 组成细胞的分子/蛋白质的结构与功能.md",
+      "x": 0,
+      "y": 900,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "nucleic",
+      "type": "file",
+      "file": "必修一 分子与细胞/02 组成细胞的分子/核酸的结构与分布.md",
+      "x": 0,
+      "y": 1200,
+      "width": 340,
+      "height": 170,
+      "color": "2"
+    },
+    {
+      "id": "membrane",
+      "type": "file",
+      "file": "必修一 分子与细胞/03 细胞的基本结构/细胞膜与生物膜系统.md",
+      "x": 520,
+      "y": 0,
+      "width": 340,
+      "height": 170,
+      "color": "3"
+    },
+    {
+      "id": "organelles",
+      "type": "file",
+      "file": "必修一 分子与细胞/03 细胞的基本结构/细胞器的分工与比较.md",
+      "x": 520,
+      "y": 300,
+      "width": 340,
+      "height": 170,
+      "color": "3"
+    },
+    {
+      "id": "nucleus",
+      "type": "file",
+      "file": "必修一 分子与细胞/03 细胞的基本结构/细胞核的结构与功能.md",
+      "x": 520,
+      "y": 600,
+      "width": 340,
+      "height": 170,
+      "color": "3"
+    },
+    {
+      "id": "secretion",
+      "type": "file",
+      "file": "必修一 分子与细胞/03 细胞的基本结构/分泌蛋白的合成与运输.md",
+      "x": 520,
+      "y": 900,
+      "width": 340,
+      "height": 170,
+      "color": "3"
+    },
+    {
+      "id": "osmosis",
+      "type": "file",
+      "file": "必修一 分子与细胞/04 细胞的物质输入与输出/渗透作用与质壁分离.md",
+      "x": 1040,
+      "y": 0,
+      "width": 340,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "transport",
+      "type": "file",
+      "file": "必修一 分子与细胞/04 细胞的物质输入与输出/跨膜运输与囊泡运输.md",
+      "x": 1040,
+      "y": 300,
+      "width": 340,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "enzyme",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/酶的本质与催化作用.md",
+      "x": 1040,
+      "y": 600,
+      "width": 340,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "atp",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/ATP与细胞供能.md",
+      "x": 1040,
+      "y": 900,
+      "width": 340,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "respiration",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/细胞呼吸的过程与能量变化.md",
+      "x": 1560,
+      "y": 0,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "photo",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/光合作用的过程与物质变化.md",
+      "x": 1560,
+      "y": 300,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "curve",
+      "type": "file",
+      "file": "必修一 分子与细胞/05 细胞的能量供应和利用/光合速率、补偿点与曲线分析.md",
+      "x": 1560,
+      "y": 600,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "cycle",
+      "type": "file",
+      "file": "必修一 分子与细胞/06 细胞的生命历程/细胞周期与有丝分裂.md",
+      "x": 1560,
+      "y": 900,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "aging",
+      "type": "file",
+      "file": "必修一 分子与细胞/06 细胞的生命历程/细胞衰老、自噬与凋亡.md",
+      "x": 1560,
+      "y": 1200,
+      "width": 340,
+      "height": 170,
+      "color": "5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "class",
+      "fromSide": "right",
+      "toNode": "organelles",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "真核与原核的结构差异"
+    },
+    {
+      "id": "e1",
+      "fromNode": "water",
+      "fromSide": "right",
+      "toNode": "osmosis",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "水分与渗透压"
+    },
+    {
+      "id": "e2",
+      "fromNode": "lipid",
+      "fromSide": "right",
+      "toNode": "membrane",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "磷脂构成膜支架"
+    },
+    {
+      "id": "e3",
+      "fromNode": "protein",
+      "fromSide": "right",
+      "toNode": "enzyme",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "多数酶是蛋白质"
+    },
+    {
+      "id": "e4",
+      "fromNode": "protein",
+      "fromSide": "right",
+      "toNode": "transport",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "合成转运蛋白"
+    },
+    {
+      "id": "e5",
+      "fromNode": "nucleic",
+      "fromSide": "right",
+      "toNode": "nucleus",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "DNA与核质交流"
+    },
+    {
+      "id": "e6",
+      "fromNode": "membrane",
+      "fromSide": "right",
+      "toNode": "transport",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "选择透过性"
+    },
+    {
+      "id": "e7",
+      "fromNode": "organelles",
+      "fromSide": "right",
+      "toNode": "secretion",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "细胞器协作"
+    },
+    {
+      "id": "e8",
+      "fromNode": "nucleus",
+      "fromSide": "right",
+      "toNode": "secretion",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "转录与翻译"
+    },
+    {
+      "id": "e9",
+      "fromNode": "secretion",
+      "fromSide": "right",
+      "toNode": "transport",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "囊泡与膜融合"
+    },
+    {
+      "id": "e10",
+      "fromNode": "enzyme",
+      "fromSide": "right",
+      "toNode": "respiration",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "催化分解反应"
+    },
+    {
+      "id": "e11",
+      "fromNode": "atp",
+      "fromSide": "right",
+      "toNode": "transport",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "为主动运输供能"
+    },
+    {
+      "id": "e12",
+      "fromNode": "respiration",
+      "fromSide": "right",
+      "toNode": "atp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "释放能量合成ATP"
+    },
+    {
+      "id": "e13",
+      "fromNode": "photo",
+      "fromSide": "right",
+      "toNode": "atp",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "光反应合成ATP"
+    },
+    {
+      "id": "e14",
+      "fromNode": "respiration",
+      "fromSide": "right",
+      "toNode": "curve",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "呼吸消耗"
+    },
+    {
+      "id": "e15",
+      "fromNode": "photo",
+      "fromSide": "right",
+      "toNode": "curve",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "总光合制造"
+    },
+    {
+      "id": "e16",
+      "fromNode": "nucleus",
+      "fromSide": "right",
+      "toNode": "cycle",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "核DNA复制与分配"
+    },
+    {
+      "id": "e17",
+      "fromNode": "organelles",
+      "fromSide": "right",
+      "toNode": "aging",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "溶酶体参与回收"
+    }
+  ]
+}
