@@ -55,14 +55,15 @@ def homepage_link(m):
     embed,target=m.group(1),m.group(2)
     base,*alias=target.split('|',1)
     name,*anchor=base.split('#',1)
-    if name in ('生物知识库','生物知识库.md'):
+    if name in ('00 生物知识库','00 生物知识库.md','生物知识库','生物知识库.md'):
         base='index'+('#'+anchor[0] if anchor else '')
         return embed+'[['+base+'|'+(alias[0] if alias else '生物知识库')+']]'
     return m.group(0)
 
 def export(source):
     source=source.resolve()
-    if not (source/'生物知识库.md').is_file():raise ValueError('Expected the biology folder containing 生物知识库.md')
+    home_file=source/'00 生物知识库.md' if (source/'00 生物知识库.md').is_file() else source/'生物知识库.md'
+    if not home_file.is_file():raise ValueError('Expected the biology folder containing 00 生物知识库.md or 生物知识库.md')
     dest=PROJECT/'content';dest.mkdir(exist_ok=True)
     manifest_path=PROJECT/'.quartz-cache/biology-export.json'
     old=json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
@@ -71,7 +72,7 @@ def export(source):
         if not p.is_file() or p.suffix not in ('.md','.canvas','.png','.jpg','.jpeg','.gif','.webp','.svg','.pdf'):continue
         rel=p.relative_to(source)
         if any(part.startswith('.') for part in rel.parts):continue
-        if p.name=='生物知识库.md':rel=Path('index.md')
+        if p.name in ('00 生物知识库.md','生物知识库.md'):rel=Path('index.md')
         if p.suffix=='.md':
             meta,body=split_note(p)
             def convert(m):
