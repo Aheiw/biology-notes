@@ -8,6 +8,8 @@ import spaRouterScript from "../../components/scripts/spa.inline"
 // @ts-ignore
 import popoverScript from "../../components/scripts/popover.inline"
 // @ts-ignore
+import answerToggleScript from "../../components/scripts/answerToggle.inline"
+// @ts-ignore
 import prefetchScript from "../../components/scripts/prefetch.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
@@ -102,6 +104,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // popovers
   if (cfg.enablePopovers) {
     componentResources.afterDOMLoaded.push(popoverScript)
+    componentResources.afterDOMLoaded.push(answerToggleScript)
     componentResources.css.push(popoverStyle)
   }
 
