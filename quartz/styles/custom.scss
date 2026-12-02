@@ -40,16 +40,32 @@ th { background: var(--highlight); }
   }
 }
 
-.chem-sidebar-toggle {
+.chem-edge-toggle {
+  position: fixed;
+  top: 50%;
+  z-index: 90;
   display: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: var(--light);
+  color: var(--secondary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    background: var(--highlight);
+    border-color: var(--secondary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
 }
 
-@media (min-width: 801px) {
-  .chem-sidebar-toggle {
-    display: inline-flex;
-    align-items: center;
-  }
-
+@media (min-width: 800px) {
   html[data-left-collapsed="true"] .page > #quartz-body {
     & .sidebar.left {
       display: none !important;
@@ -63,7 +79,7 @@ th { background: var(--highlight); }
   }
 }
 
-@media (min-width: 801px) and (max-width: 1200px) {
+@media (min-width: 800px) and (max-width: 1200px) {
   html[data-left-collapsed="true"] .page > #quartz-body {
     grid-template-columns: minmax(0, 1fr) !important;
     grid-template-areas:
@@ -84,7 +100,8 @@ th { background: var(--highlight); }
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 799px) {
   article { font-size: 16px; }
   table { font-size: 0.88rem; }
+  .chem-edge-toggle { display: none !important; }
 }
